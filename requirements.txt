@@ -1,0 +1,8 @@
+groq>=1.1.1
+faster-whisper
+edge-tts
+sounddevice
+numpy
+python-dotenv
+pygame
+scipy
